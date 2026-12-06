@@ -1,0 +1,379 @@
+row_id,risk_level,evidence,factors
+P00156,Attempt,,"['low self-esteem', 'hopelessness']"
+P00157,Attempt,,[]
+P00158,Attempt,,[]
+P00159,Ideation,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P00160,Attempt,,"['emotion dysregulation', 'hopelessness']"
+P00161,Attempt,,[]
+P00162,Attempt,,[]
+P00163,Ideation,,"['substance use', 'emotion dysregulation']"
+P00164,Attempt,,[]
+P00351,Attempt,,"['low self-esteem', 'hopelessness']"
+P00352,Attempt,,[]
+P00353,Attempt,,[]
+P00354,Attempt,,"['emotion dysregulation', 'low self-esteem', 'social support', 'hopelessness']"
+P00355,Indicator,,[]
+P00356,Indicator,,[]
+P00357,Attempt,,"['emotion dysregulation', 'low self-esteem', 'suicide means (with access)', 'hopelessness']"
+P00358,Ideation,,"['low self-esteem', 'hopelessness']"
+P00359,Indicator,,[]
+P00360,Ideation,,[]
+P00361,Attempt,,[]
+P00362,Attempt,,[]
+P00525,Attempt,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P00526,Attempt,,"['low self-esteem', 'hopelessness']"
+P00527,Attempt,,['hopelessness']
+P00528,Indicator,,[]
+P00529,Indicator,,['mental health issues']
+P00530,Indicator,,"['low self-esteem', 'hopelessness']"
+P00531,Attempt,,[]
+P00532,Attempt,,"['poor social support', 'low self-esteem', 'social support', 'hopelessness']"
+P00533,Behavior,,[]
+P00534,Attempt,,[]
+P00535,Attempt,,[]
+P00536,Attempt,,[]
+P00537,Ideation,,['hopelessness']
+P00538,Attempt,,[]
+P00539,Indicator,,"['stressful life event', 'low self-esteem', 'interpersonal difficulty', 'hopelessness']"
+P00540,Attempt,,['social support']
+P00541,Attempt,,['hopelessness']
+P00542,Behavior,,"['low self-esteem', 'hopelessness']"
+P00543,Attempt,,[]
+P00544,Attempt,,[]
+P00545,Attempt,,['hopelessness']
+P00546,Attempt,,[]
+P00547,Attempt,,"['mental health issues', 'dysfunctional family', 'emotion dysregulation', 'hopelessness']"
+P00548,Attempt,,"['poor social support', 'social support', 'hopelessness']"
+P00704,Attempt,,['mental health issues']
+P00705,Ideation,,"['mental health issues', 'low self-esteem', 'interpersonal difficulty', 'social support']"
+P00706,Ideation,,[]
+P00707,Attempt,,[]
+P00708,Ideation,,"['mental health issues', 'low self-esteem', 'low socio-economic status']"
+P00709,Indicator,,[]
+P00710,Indicator,,[]
+P01053,Attempt,,[]
+P01054,Attempt,,"['low self-esteem', 'hopelessness']"
+P01055,Ideation,,"['dysfunctional family', 'low self-esteem', 'interpersonal difficulty']"
+P01056,Ideation,,"['low self-esteem', 'hopelessness']"
+P01057,Indicator,,[]
+P01058,Behavior,,[]
+P01059,Attempt,,[]
+P01060,Attempt,,"['social support', 'coping strategy', 'poor social support', 'hopelessness', 'psychological capital', 'sense of responsibility', 'low self-esteem']"
+P01061,Attempt,,"['mental health issues', 'substance use', 'hopelessness']"
+P01062,Indicator,,[]
+P01063,Indicator,,[]
+P01064,Attempt,,[]
+P01065,Ideation,,"['low self-esteem', 'hopelessness']"
+P01066,Attempt,,[]
+P01282,Attempt,,[]
+P01283,Ideation,,"['dysfunctional family', 'emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P01284,Attempt,,[]
+P01285,Indicator,,[]
+P01286,Indicator,,['hopelessness']
+P01287,Attempt,,[]
+P01288,Attempt,,[]
+P01289,Attempt,,[]
+P01290,Attempt,,[]
+P01370,Ideation,,['mental health issues']
+P01371,Ideation,,['cognitive deficits']
+P01372,Attempt,,[]
+P01373,Attempt,,"['low self-esteem', 'hopelessness']"
+P01374,Attempt,,"['low self-esteem', 'coping strategy', 'hopelessness']"
+P01375,Behavior,,[]
+P01376,Attempt,,['hopelessness']
+P01377,Attempt,,[]
+P01378,Indicator,,"['mental health issues', 'emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P01545,Indicator,,[]
+P01546,Indicator,,[]
+P01547,Attempt,,"['mental health issues', 'hopelessness']"
+P01548,Ideation,,[]
+P01549,Attempt,,[]
+P01550,Attempt,,['substance use']
+P01551,Attempt,,"['mental health issues', 'low self-esteem', 'social support', 'hopelessness']"
+P01552,Indicator,,[]
+P01772,Attempt,,"['emotion dysregulation', 'low self-esteem', 'poor social support', 'social support']"
+P01773,Attempt,,['hopelessness']
+P01774,Ideation,,['hopelessness']
+P01775,Attempt,,[]
+P01776,Ideation,,[]
+P01777,Attempt,,[]
+P01778,Attempt,,"['low self-esteem', 'hopelessness']"
+P01779,Attempt,,[]
+P01780,Behavior,,[]
+P01781,Attempt,,"['low self-esteem', 'hopelessness']"
+P01782,Attempt,,[]
+P01783,Attempt,,[]
+P01784,Attempt,,"['low self-esteem', 'interpersonal difficulty', 'hopelessness']"
+P01785,Behavior,,['low self-esteem']
+P01786,Attempt,,['mental health issues']
+P01787,Ideation,,"['mental health issues', 'low self-esteem']"
+P01788,Attempt,,[]
+P01789,Ideation,,"['psychological capital', 'stressful life event', 'social support', 'coping strategy']"
+P01790,Attempt,,[]
+P02050,Attempt,,[]
+P02051,Attempt,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P02052,Attempt,,[]
+P02053,Attempt,,"['low self-esteem', 'coping strategy', 'hopelessness']"
+P02054,Behavior,,[]
+P02055,Attempt,,['hopelessness']
+P02056,Attempt,,['mental health issues']
+P02073,Attempt,,[]
+P02074,Attempt,,"['mental health issues', 'emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P02075,Ideation,,"['social support', 'hopelessness', 'emotion dysregulation', 'low self-esteem', 'traumatic experience']"
+P02076,Indicator,,"['mental health issues', 'social support', 'poor social support', 'hopelessness', 'low self-esteem', 'low socio-economic status']"
+P02077,Behavior,,['low self-esteem']
+P02078,Attempt,,[]
+P02079,Ideation,,[]
+P02080,Indicator,,[]
+P02081,Indicator,,[]
+P02082,Attempt,,"['mental health issues', 'low self-esteem']"
+P02083,Attempt,,['mental health issues']
+P02084,Attempt,,['mental health issues']
+P02181,Attempt,,"['low self-esteem', 'hopelessness']"
+P02182,Ideation,,"['sense of responsibility', 'meaning in life', 'hopelessness']"
+P02183,Behavior,,"['substance use', 'poor social support', 'social support', 'hopelessness']"
+P02184,Attempt,,"['psychological capital', 'low self-esteem', 'hopelessness']"
+P02185,Attempt,,"['substance use', 'poor social support', 'social support', 'hopelessness']"
+P02186,Indicator,,[]
+P02187,Attempt,,[]
+P02188,Attempt,,[]
+P02189,Attempt,,['hopelessness']
+P02438,Attempt,,[]
+P02439,Indicator,,[]
+P02440,Attempt,,[]
+P02441,Attempt,,[]
+P02442,Attempt,,"['mental health issues', 'hopelessness']"
+P02443,Attempt,,[]
+P02444,Attempt,,['sense of responsibility']
+P02461,Indicator,,['hopelessness']
+P02462,Indicator,,[]
+P02463,Attempt,,[]
+P02464,Behavior,,"['low self-esteem', 'social support']"
+P02465,Ideation,,"['low self-esteem', 'hopelessness']"
+P02466,Indicator,,"['mental health issues', 'hopelessness', 'substance use', 'physical health/characteristic', 'emotion dysregulation', 'low self-esteem']"
+P02467,Indicator,,['social support']
+P00008,Behavior,,['hopelessness']
+P00009,Behavior,,"['mental health issues', 'low self-esteem', ""exposure to others' suicide"", 'hopelessness']"
+P00010,Ideation,,['hopelessness']
+P00011,Indicator,,['mental health issues']
+P00012,Indicator,,[]
+P00013,Ideation,,['low self-esteem']
+P00014,Attempt,,['mental health issues']
+P00222,Attempt,,"['emotion dysregulation', 'poor social support', 'social support', 'hopelessness']"
+P00223,Attempt,,['social support']
+P00224,Ideation,,"['low self-esteem', 'hopelessness']"
+P00225,Behavior,,['hopelessness']
+P00226,Ideation,,"['low self-esteem', 'hopelessness']"
+P00227,Attempt,,[]
+P00228,Indicator,,"['emotion dysregulation', 'hopelessness']"
+P00229,Attempt,,"['mental health issues', 'social support', 'poor social support', 'hopelessness', 'emotion dysregulation', 'low self-esteem']"
+P00230,Ideation,,[]
+P00231,Attempt,,"['mental health issues', 'emotion dysregulation']"
+P00232,Ideation,,"['low self-esteem', 'hopelessness']"
+P00233,Behavior,,[]
+P00273,Attempt,,"['low self-esteem', 'hopelessness']"
+P00274,Attempt,,[]
+P00275,Attempt,,[]
+P00276,Ideation,,['hopelessness']
+P00277,Attempt,,['mental health issues']
+P00278,Attempt,,"['mental health issues', 'hopelessness']"
+P00279,Attempt,,['hopelessness']
+P00280,Attempt,,['low self-esteem']
+P00281,Attempt,,"['coping strategy', 'hopelessness']"
+P00282,Attempt,,['coping strategy']
+P00283,Attempt,,['hopelessness']
+P00284,Attempt,,['hopelessness']
+P00810,Attempt,,[]
+P00811,Indicator,,[]
+P00812,Attempt,,"['mental health issues', 'substance use']"
+P00813,Ideation,,[]
+P00814,Attempt,,[]
+P00815,Attempt,,['hopelessness']
+P00816,Attempt,,"['poor social support', 'social support', 'coping strategy']"
+P00940,Behavior,,"['mental health issues', 'hopelessness']"
+P00941,Indicator,,[]
+P00942,Behavior,,['mental health issues']
+P00943,Indicator,,[]
+P00944,Indicator,,[]
+P00945,Indicator,,"['mental health issues', 'low self-esteem', 'social support']"
+P00946,Attempt,,[]
+P00947,Attempt,,"['mental health issues', 'hopelessness', 'stressful life event', 'emotion dysregulation', 'low self-esteem']"
+P01117,Attempt,,"['emotion dysregulation', 'hopelessness']"
+P01118,Attempt,,"['mental health issues', 'substance use', 'hopelessness']"
+P01119,Attempt,,"['emotion dysregulation', 'hopelessness']"
+P01120,Attempt,,[]
+P01121,Attempt,,"['prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01122,Attempt,,[]
+P01123,Attempt,,"['interpersonal violence', 'hopelessness']"
+P01124,Attempt,,"['suicide means (with access)', 'hopelessness']"
+P01125,Attempt,,"['prior self-harm or suicidal thought/attempt', 'low self-esteem', 'hopelessness']"
+P01126,Behavior,,"['emotion dysregulation', 'hopelessness']"
+P01127,Attempt,,['hopelessness']
+P01128,Behavior,,"['emotion dysregulation', 'low self-esteem', 'interpersonal violence']"
+P01129,Attempt,,[]
+P01130,Attempt,,"['sense of responsibility', 'prior self-harm or suicidal thought/attempt', 'meaning in life', 'suicide means (with access)']"
+P01131,Attempt,,"['social support', 'poor social support', 'hopelessness', 'prior self-harm or suicidal thought/attempt', 'emotion dysregulation', 'low self-esteem']"
+P01132,Ideation,,"['coping strategy', 'hopelessness']"
+P01133,Attempt,,"['poor social support', 'low self-esteem', 'social support', 'hopelessness']"
+P01134,Attempt,,"['low self-esteem', 'hopelessness']"
+P01174,Indicator,,[]
+P01175,Attempt,,[]
+P01176,Attempt,,"['low self-esteem', 'hopelessness']"
+P01177,Ideation,,"['social support', 'poor social support', 'hopelessness', 'emotion dysregulation', 'low self-esteem']"
+P01178,Attempt,,"['low self-esteem', 'hopelessness']"
+P01179,Attempt,,['low self-esteem']
+P01180,Ideation,,"['mental health issues', 'social support', 'coping strategy', 'poor social support', 'hopelessness', 'low self-esteem']"
+P01181,Attempt,,[]
+P01360,Attempt,,[]
+P01361,Ideation,,[]
+P01362,Indicator,,[]
+P01363,Indicator,,"['mental health issues', 'social support', 'hopelessness']"
+P01364,Attempt,,"['mental health issues', 'low self-esteem', 'hopelessness']"
+P01365,Attempt,,"['low self-esteem', 'hopelessness']"
+P01366,Attempt,,"['low self-esteem', 'hopelessness']"
+P01367,Attempt,,"['low self-esteem', 'hopelessness']"
+P01368,Indicator,,['hopelessness']
+P01369,Attempt,,[]
+P01463,Attempt,,['hopelessness']
+P01464,Ideation,,[]
+P01465,Attempt,,['hopelessness']
+P01466,Ideation,,"['social support', 'poor social support', 'hopelessness', 'emotion dysregulation', 'low self-esteem']"
+P01467,Attempt,,[]
+P01468,Ideation,,[]
+P01469,Attempt,,[]
+P01470,Ideation,,"['mental health issues', 'low self-esteem', 'hopelessness']"
+P01478,Attempt,,"['emotion dysregulation', 'hopelessness']"
+P01479,Attempt,,"['low self-esteem', 'social support']"
+P01480,Indicator,,"['mental health issues', 'social support']"
+P01481,Attempt,,[]
+P01482,Attempt,,"['prior self-harm or suicidal thought/attempt', 'low self-esteem']"
+P01483,Indicator,,"['poor social support', 'low self-esteem', 'social support']"
+P01484,Indicator,,['hopelessness']
+P01485,Indicator,,['hopelessness']
+P01486,Attempt,,['low self-esteem']
+P01487,Indicator,,[]
+P01488,Attempt,,[]
+P01489,Ideation,,[]
+P01490,Attempt,,[]
+P01491,Ideation,,[]
+P01492,Attempt,,[]
+P01493,Attempt,,['social support']
+P01494,Indicator,,['hopelessness']
+P01583,Attempt,,[]
+P01584,Attempt,,['low self-esteem']
+P01585,Ideation,,['hopelessness']
+P01586,Behavior,,[]
+P01587,Attempt,,"['psychological capital', 'emotion dysregulation', 'hopelessness']"
+P01588,Attempt,,['mental health issues']
+P01589,Attempt,,['mental health issues']
+P01590,Attempt,,[]
+P01591,Attempt,,"['low self-esteem', 'hopelessness']"
+P01592,Ideation,,"['low self-esteem', 'hopelessness']"
+P01593,Attempt,,['low self-esteem']
+P01594,Ideation,,[]
+P01595,Attempt,,[]
+P01596,Attempt,,"['dysfunctional family', 'low self-esteem', 'hopelessness']"
+P01597,Attempt,,[]
+P01598,Indicator,,['low self-esteem']
+P01599,Attempt,,"['mental health issues', 'substance use']"
+P01600,Attempt,,"['low self-esteem', 'hopelessness']"
+P01601,Attempt,,"['emotion dysregulation', 'hopelessness']"
+P01602,Attempt,,[]
+P01646,Attempt,,[]
+P01647,Attempt,,"['low self-esteem', 'hopelessness']"
+P01648,Indicator,,[]
+P01649,Attempt,,[]
+P01650,Attempt,,['hopelessness']
+P01651,Attempt,,"['mental health issues', 'substance use', 'hopelessness']"
+P01652,Attempt,,[]
+P01653,Attempt,,"['emotion dysregulation', 'suicide means (with access)']"
+P01654,Ideation,,['low self-esteem']
+P01655,Attempt,,[]
+P01656,Attempt,,"['mental health issues', 'substance use', 'low self-esteem', 'hopelessness']"
+P01657,Attempt,,[]
+P01658,Attempt,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P01659,Indicator,,[]
+P01660,Attempt,,['hopelessness']
+P01661,Attempt,,[]
+P01662,Attempt,,['suicide means (with access)']
+P01663,Attempt,,"['substance use', 'low self-esteem', 'hopelessness']"
+P01664,Attempt,,[]
+P01665,Attempt,,[]
+P01666,Attempt,,"['mental health issues', 'social support', 'poor social support', 'hopelessness', 'substance use', 'low self-esteem']"
+P01667,Attempt,,[]
+P01668,Attempt,,[]
+P01669,Attempt,,[]
+P01670,Attempt,,[]
+P01671,Ideation,,"['mental health issues', 'low self-esteem', 'interpersonal difficulty', 'hopelessness']"
+P01672,Attempt,,[]
+P01673,Attempt,,[]
+P01848,Indicator,,[]
+P01849,Attempt,,"['prior self-harm or suicidal thought/attempt', 'low self-esteem']"
+P01850,Ideation,,"['psychological capital', 'coping strategy', 'hopelessness']"
+P01851,Attempt,,[]
+P01852,Attempt,,[]
+P01853,Ideation,,"['mental health issues', 'low self-esteem', 'interpersonal violence', 'hopelessness']"
+P01854,Indicator,,[]
+P01983,Attempt,,"['interpersonal difficulty', 'social support', 'substance use', 'emotion dysregulation', 'low self-esteem']"
+P01984,Attempt,,"['poor social support', 'social support']"
+P01985,Behavior,,"['poor social support', 'low self-esteem', 'social support', 'hopelessness']"
+P01986,Attempt,,['low self-esteem']
+P01987,Ideation,,['psychological capital']
+P01988,Ideation,,[]
+P01989,Indicator,,"['low self-esteem', 'hopelessness']"
+P01990,Ideation,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P01991,Attempt,,[]
+P01992,Attempt,,[]
+P01993,Attempt,,[]
+P01994,Ideation,,"['mental health issues', 'hopelessness']"
+P01995,Ideation,,"['low self-esteem', 'hopelessness']"
+P01996,Attempt,,"['low self-esteem', 'hopelessness']"
+P02114,Ideation,,"['low self-esteem', 'hopelessness']"
+P02115,Attempt,,[]
+P02116,Attempt,,['hopelessness']
+P02117,Attempt,,"['emotion dysregulation', 'low self-esteem', 'interpersonal violence']"
+P02118,Attempt,,"['mental health issues', 'low self-esteem']"
+P02119,Attempt,,[]
+P02120,Attempt,,['hopelessness']
+P02121,Behavior,,"['mental health issues', 'low self-esteem', 'hopelessness']"
+P02122,Attempt,,"['mental health issues', 'emotion dysregulation', 'hopelessness']"
+P02123,Attempt,,['hopelessness']
+P02124,Indicator,,"['mental health issues', 'emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P02272,Behavior,,[]
+P02273,Attempt,,"['social support', 'poor social support', 'hopelessness', 'emotion dysregulation', 'low self-esteem', 'low socio-economic status']"
+P02274,Attempt,,"['low self-esteem', 'hopelessness']"
+P02275,Attempt,,[]
+P02276,Attempt,,[]
+P02277,Attempt,,['hopelessness']
+P02278,Attempt,,[]
+P02279,Attempt,,['hopelessness']
+P02280,Attempt,,[]
+P02281,Attempt,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P02282,Indicator,,[]
+P02283,Attempt,,[]
+P02284,Attempt,,[]
+P02285,Attempt,,[]
+P02286,Attempt,,[]
+P02287,Behavior,,['mental health issues']
+P02288,Behavior,,[]
+P02289,Behavior,,"['mental health issues', 'emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P02290,Indicator,,['hopelessness']
+P02291,Attempt,,"['low self-esteem', 'interpersonal difficulty', 'hopelessness']"
+P02292,Attempt,,"['low self-esteem', 'hopelessness']"
+P02293,Attempt,,"['low self-esteem', 'interpersonal difficulty', 'social support', 'hopelessness']"
+P02294,Indicator,,[]
+P02454,Indicator,,[]
+P02455,Indicator,,[]
+P02456,Attempt,,"['psychological capital', 'hopelessness']"
+P02457,Indicator,,[]
+P02458,Behavior,,"['mental health issues', 'low self-esteem', 'hopelessness']"
+P02459,Ideation,,[]
+P02460,Indicator,,[]
+P02492,Attempt,,['hopelessness']
+P02493,Attempt,,[]
+P02494,Attempt,,[]
+P02495,Attempt,,[]
+P02496,Attempt,,[]
+P02497,Attempt,,[]
+P02498,Attempt,,"['low self-esteem', 'hopelessness']"
+P02499,Attempt,,[]

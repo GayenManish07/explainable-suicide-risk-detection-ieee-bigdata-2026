@@ -1,0 +1,54 @@
+Submission scored successfully! Composite: 0.3740 | Subtask1: 0.3975 | Subtask2: 0.3191  mistral fewshot
+
+Composite: 0.3874 | Subtask1: 0.5281 | Subtask2: 0.0589  custom approach.
+
+Composite: 0.4599 | Subtask1: 0.6339 | Subtask2: 0.0540 at 5 epochs
+
+Composite: 0.4433 | Subtask1: 0.6269 | Subtask2: 0.0148 at 10 epochs
+
+Composite: 0.4635 | Subtask1: 0.6396 | Subtask2: 0.0525 at 20 epochs
+
+Composite: 0.4855 | Subtask1: 0.6702 | Subtask2: 0.0546 at 40 epochs
+
+Composite: 0.4855 | Subtask1: 0.6702 | Subtask2: 0.0546 at 44 epochs
+
+
+Composite: 0.4715 | Subtask1: 0.6279 | Subtask2: 0.1063 updated code at 20 epochs
+
+Composite: 0.5354 | Subtask1: 0.7067 | Subtask2: 0.1359 highly updated code at 33 epochs
+
+Composite: 0.5877 | Subtask1: 0.7067 | Subtask2: 0.3102 combined custom task 1 and qwen task 2
+
+Composite: 0.5372 | Subtask1: 0.6477 | Subtask2: 0.2795 after applying weighting mechanism for task 2
+
+Composite: 0.5473 | Subtask1: 0.6477 | Subtask2: 0.3129  best weighted task 2
+
+Composite: 0.5410 | Subtask1: 0.6585 | Subtask2: 0.2668  weighted epoch 20
+
+Composite: 0.5874 | Subtask1: 0.7051 | Subtask2: 0.3125  two model approach
+
+Composite: 0.6086 | Subtask1: 0.7051 | Subtask2: 0.3832  hybrid union ensemble (ML threshold 0.90 + Qwen)
+
+Composite: 0.6117 | Subtask1: 0.7097 | Subtask2: 0.3832  hybrid ensemble
+
+Composite: 0.5710 | Subtask1: 0.7097 | Subtask2: 0.2474  llama binary QA (zero-shot, overpredicting)
+
+Composite: 0.5596 | Subtask1: 0.7097 | Subtask2: 0.2096  deepseek multi-label QA (zero-shot, underpredicting)
+
+Composite: 0.5827 | Subtask1: 0.6953 | Subtask2: 0.3199  dual model approach updated threshold 0.5
+
+Composite 0.5837 | Subtask1: 0.6953 | Subtask2: 0.3234 dual model appraoch update threshold 0.8
+
+Composite: 0.5669 | Subtask1: 0.6953 | Subtask2: 0.2675 dual model approach updated threshold 0.2
+
+Composite: 0.6396 | Subtask1: 0.7097 | Subtask2: 0.4761 using antigravity for task 2
+
+Composite: 0.5621 | Subtask1: 0.5989 | Subtask2: 0.4761 using task 1 and 2 from antigravity
+
+Composite: 0.6637 | Subtask1: 0.7275 | Subtask2: 0.5149 using claude
+
+Composite: 0.6632 | Subtask1: 0.7229 | Subtask2: 0.5239 using claude zeroshot
+
+Composite: 0.5230 | Subtask1: 0.5911 | Subtask2: 0.3641 Plan C
+
+Composite: 0.5814 | Subtask1: 0.6953 | Subtask2: 0.3156 Plan D, cascaded

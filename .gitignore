@@ -1,0 +1,50 @@
+# Model weights, checkpoints, adapters, and serialized encoders
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.msgpack
+*.h5
+*.onnx
+*.pkl
+*.ckpt
+checkpoints/
+llama_3_1_8b_local/
+mistral_7b_local/
+qwen_lora_output/
+qwen_lora_final/
+qwen_qlora_output/
+
+# Raw competition datasets and Excel sheets (keep local only)
+data/
+train.csv
+train.xlsx
+train.jsonl
+preprocessed_train.csv
+preprocessed_test.csv
+leaderboard.csv
+leaderboard.xlsx
+
+# Vector database indexes and raw embeddings
+*.index
+*.tv
+*.npy
+train_metadata*.json
+train_labels.json
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Nested external reference repository (avoid embedded gitlink)
+LLM-multilabel-differently/
+
+# OS / IDE temporary files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,379 @@
+row_id,factors
+P00008,[]
+P00009,[]
+P00010,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'physical health/characteristic', 'poor social support', 'sense of responsibility', 'stressful life event', 'traumatic experience']"
+P00011,[]
+P00012,[]
+P00013,[]
+P00014,[]
+P00156,"['hopelessness', 'interpersonal difficulty', 'mental health issues', 'traumatic experience']"
+P00157,"['hopelessness', 'mental health issues', 'suicide means (with access)']"
+P00158,"['emotion dysregulation', 'hopelessness', 'low self-esteem']"
+P00159,"['hopelessness', 'low self-esteem', 'mental health issues']"
+P00160,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00161,"['hopelessness', 'interpersonal difficulty', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00162,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P00163,"['hopelessness', 'prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P00164,"['hopelessness', 'interpersonal violence', 'prior self-harm or suicidal thought/attempt']"
+P00222,"['emotion dysregulation', 'hopelessness']"
+P00223,"['coping strategy', 'emotion dysregulation', 'hopelessness']"
+P00224,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00225,"['hopelessness', 'suicide means (with access)']"
+P00226,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P00227,"['hopelessness', 'low self-esteem', 'meaning in life']"
+P00228,"['emotion dysregulation', 'hopelessness', 'mental health issues']"
+P00229,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P00230,"['hopelessness', 'mental health issues', 'physical health/characteristic', 'substance use']"
+P00231,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P00232,[]
+P00233,"['hopelessness', 'interpersonal difficulty', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00273,"['coping strategy', 'hopelessness', 'low self-esteem', 'mental health issues', 'poor social support', 'stressful life event']"
+P00274,"['prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00275,['hopelessness']
+P00276,"['hopelessness', 'low self-esteem']"
+P00277,['hopelessness']
+P00278,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'low socio-economic status', 'mental health issues']"
+P00279,[]
+P00280,['hopelessness']
+P00281,"['hopelessness', 'low self-esteem']"
+P00282,[]
+P00283,['prior self-harm or suicidal thought/attempt']
+P00284,"['hopelessness', 'meaning in life', 'prior self-harm or suicidal thought/attempt']"
+P00351,[]
+P00352,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00353,"['hopelessness', 'interpersonal difficulty', 'prior self-harm or suicidal thought/attempt']"
+P00354,"['hopelessness', 'low self-esteem', 'mental health issues', 'physical health/characteristic']"
+P00355,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00356,"['cognitive deficits', 'coping strategy', 'hopelessness', 'low self-esteem']"
+P00357,[]
+P00358,[]
+P00359,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P00360,"['interpersonal difficulty', 'low self-esteem', 'mental health issues', 'physical health/characteristic']"
+P00361,"['cognitive deficits', 'coping strategy', 'prior self-harm or suicidal thought/attempt']"
+P00362,"['hopelessness', 'low self-esteem']"
+P00525,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00526,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P00527,"['prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00528,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support']"
+P00529,"['hopelessness', 'low self-esteem']"
+P00530,"['hopelessness', 'low self-esteem', 'poor school performance']"
+P00531,['emotion dysregulation']
+P00532,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P00533,[]
+P00534,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'physical health/characteristic', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P00535,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00536,"['mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P00537,[]
+P00538,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P00539,"['hopelessness', 'low socio-economic status', 'stressful life event']"
+P00540,[]
+P00541,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'psychological capital', 'stressful life event', 'suicide means (with access)']"
+P00542,"['hopelessness', 'interpersonal violence', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00543,['coping strategy']
+P00544,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00545,[]
+P00546,"['hopelessness', 'mental health issues', 'substance use']"
+P00547,[]
+P00548,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'substance use']"
+P00704,"['hopelessness', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P00705,[]
+P00706,"['dysfunctional family', 'hopelessness', 'interpersonal violence', 'low self-esteem', 'mental health issues', 'poor social support']"
+P00707,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'traumatic experience']"
+P00708,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'interpersonal violence', 'low self-esteem', 'mental health issues', 'poor social support', 'stressful life event', 'traumatic experience']"
+P00709,[]
+P00710,[]
+P00810,"['hopelessness', 'mental health issues', 'suicide means (with access)']"
+P00811,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00812,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues']"
+P00813,"['hopelessness', 'interpersonal difficulty', 'physical health/characteristic', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00814,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00815,"['hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P00816,"['hopelessness', 'low self-esteem']"
+P00940,[]
+P00941,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility', 'stressful life event']"
+P00942,[]
+P00943,[]
+P00944,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'suicide means (with access)']"
+P00945,"['emotion dysregulation', 'interpersonal difficulty', 'mental health issues', 'poor social support', 'stressful life event', 'suicide means (with access)']"
+P00946,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'suicide means (with access)']"
+P00947,"['hopelessness', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility', 'stressful life event', 'traumatic experience']"
+P01053,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility', 'stressful life event']"
+P01054,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'traumatic experience']"
+P01055,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01056,[]
+P01057,"['hopelessness', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01058,"['mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01059,"['emotion dysregulation', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01060,"['hopelessness', 'poor social support']"
+P01061,"['hopelessness', 'substance use']"
+P01062,"['prior self-harm or suicidal thought/attempt', 'substance use']"
+P01063,[]
+P01064,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01065,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P01066,"['mental health issues', 'suicide means (with access)']"
+P01117,['substance use']
+P01118,[]
+P01119,"['emotion dysregulation', 'hopelessness', 'substance use']"
+P01120,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P01121,"['coping strategy', 'hopelessness', 'poor social support', 'substance use']"
+P01122,"['emotion dysregulation', 'hopelessness', 'interpersonal violence', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01123,['hopelessness']
+P01124,"['prior self-harm or suicidal thought/attempt', 'substance use']"
+P01125,[]
+P01126,"['coping strategy', 'hopelessness', 'interpersonal difficulty', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01127,[]
+P01128,[]
+P01129,"['coping strategy', 'hopelessness', 'prior self-harm or suicidal thought/attempt', 'substance use']"
+P01130,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt', 'psychological capital', 'stressful life event', 'substance use', 'traumatic experience']"
+P01131,"['coping strategy', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'substance use']"
+P01132,['prior self-harm or suicidal thought/attempt']
+P01133,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01134,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P01174,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'poor social support']"
+P01175,[]
+P01176,[]
+P01177,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility']"
+P01178,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01179,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01180,"['hopelessness', 'interpersonal difficulty', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01181,[]
+P01282,[]
+P01283,[]
+P01284,[]
+P01285,"['emotion dysregulation', 'hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01286,[]
+P01287,"['hopelessness', 'mental health issues', 'suicide means (with access)']"
+P01288,[]
+P01289,[]
+P01290,"['hopelessness', 'prior self-harm or suicidal thought/attempt', 'substance use']"
+P01360,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01361,"['hopelessness', 'suicide means (with access)']"
+P01362,['hopelessness']
+P01363,"['hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P01364,"['hopelessness', 'mental health issues']"
+P01365,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01366,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'interpersonal violence', 'low self-esteem', 'low socio-economic status', 'mental health issues', 'poor school performance', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'traumatic experience']"
+P01367,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01368,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01369,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01370,['hopelessness']
+P01371,"['cognitive deficits', 'dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor school performance', 'sense of responsibility', 'stressful life event', 'suicide means (with access)']"
+P01372,"['hopelessness', 'interpersonal difficulty', 'low self-esteem']"
+P01373,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility']"
+P01374,"['hopelessness', 'low self-esteem', 'mental health issues']"
+P01375,[]
+P01376,"['coping strategy', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'psychological capital', 'stressful life event']"
+P01377,"['coping strategy', 'emotion dysregulation', 'hopelessness']"
+P01378,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues']"
+P01463,"['hopelessness', 'low self-esteem']"
+P01464,[]
+P01465,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support']"
+P01466,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support']"
+P01467,"['emotion dysregulation', 'hopelessness', 'mental health issues']"
+P01468,"['hopelessness', 'low self-esteem']"
+P01469,"['hopelessness', 'low self-esteem', 'low socio-economic status', 'poor social support']"
+P01470,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'sense of responsibility']"
+P01478,"['emotion dysregulation', 'hopelessness']"
+P01479,"['hopelessness', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01480,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01481,"['coping strategy', 'emotion dysregulation', 'low self-esteem']"
+P01482,['low self-esteem']
+P01483,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'sense of responsibility']"
+P01484,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01485,[]
+P01486,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support']"
+P01487,['suicide means (with access)']
+P01488,"['hopelessness', 'mental health issues']"
+P01489,"['dysfunctional family', 'interpersonal difficulty', 'prior self-harm or suicidal thought/attempt']"
+P01490,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'sense of responsibility']"
+P01491,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'sense of responsibility']"
+P01492,"['hopelessness', 'interpersonal difficulty', 'interpersonal violence', 'poor social support', 'stressful life event']"
+P01493,"['hopelessness', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01494,"['hopelessness', 'poor social support']"
+P01545,[]
+P01546,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01547,"['cognitive deficits', 'coping strategy', 'hopelessness', 'interpersonal difficulty', 'interpersonal violence', 'low self-esteem', 'meaning in life', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility', 'sexual orientation related issues', 'stressful life event', 'substance use', 'traumatic experience']"
+P01548,[]
+P01549,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01550,"['mental health issues', 'prior self-harm or suicidal thought/attempt', 'substance use']"
+P01551,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01552,"['hopelessness', 'low self-esteem', 'mental health issues', 'physical health/characteristic', 'poor social support']"
+P01583,[]
+P01584,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01585,['coping strategy']
+P01586,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support']"
+P01587,"['hopelessness', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01588,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01589,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01590,"['coping strategy', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues']"
+P01591,['hopelessness']
+P01592,"['hopelessness', 'mental health issues', 'suicide means (with access)']"
+P01593,"['hopelessness', 'interpersonal difficulty', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01594,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01595,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'stressful life event']"
+P01596,"['dysfunctional family', 'hopelessness', 'interpersonal difficulty', 'interpersonal violence', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01597,"['emotion dysregulation', 'hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01598,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01599,"['cognitive deficits', 'hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P01600,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01601,[]
+P01602,[]
+P01646,['prior self-harm or suicidal thought/attempt']
+P01647,[]
+P01648,['prior self-harm or suicidal thought/attempt']
+P01649,"['emotion dysregulation', 'interpersonal difficulty', 'sense of responsibility']"
+P01650,['hopelessness']
+P01651,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01652,"['interpersonal difficulty', 'low self-esteem', 'mental health issues']"
+P01653,"['hopelessness', 'low self-esteem', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01654,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues']"
+P01655,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01656,[]
+P01657,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01658,"['hopelessness', 'mental health issues']"
+P01659,['hopelessness']
+P01660,['prior self-harm or suicidal thought/attempt']
+P01661,"['mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01662,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01663,"['hopelessness', 'low self-esteem', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility']"
+P01664,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01665,[]
+P01666,"['coping strategy', 'hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01667,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01668,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01669,['hopelessness']
+P01670,[]
+P01671,[]
+P01672,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'suicide means (with access)']"
+P01673,"['coping strategy', 'hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01772,[]
+P01773,"['hopelessness', 'mental health issues']"
+P01774,"['hopelessness', 'low self-esteem', 'mental health issues']"
+P01775,[]
+P01776,[]
+P01777,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01778,"['emotion dysregulation', 'hopelessness', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P01779,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01780,['hopelessness']
+P01781,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P01782,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01783,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01784,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01785,['coping strategy']
+P01786,[]
+P01787,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01788,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01789,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01790,"['hopelessness', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P01848,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'low self-esteem', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01849,['prior self-harm or suicidal thought/attempt']
+P01850,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01851,['prior self-harm or suicidal thought/attempt']
+P01852,"['coping strategy', 'hopelessness', 'mental health issues', 'poor social support', 'psychological capital']"
+P01853,"['hopelessness', 'interpersonal violence', 'prior self-harm or suicidal thought/attempt']"
+P01854,"['hopelessness', 'interpersonal violence', 'low self-esteem', 'mental health issues', 'poor social support']"
+P01983,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'mental health issues', 'poor social support']"
+P01984,[]
+P01985,"['hopelessness', 'stressful life event', 'traumatic experience']"
+P01986,"['emotion dysregulation', 'low self-esteem', 'stressful life event']"
+P01987,['prior self-harm or suicidal thought/attempt']
+P01988,[]
+P01989,['hopelessness']
+P01990,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'mental health issues']"
+P01991,"['coping strategy', 'emotion dysregulation', 'mental health issues', 'stressful life event']"
+P01992,[]
+P01993,[]
+P01994,[]
+P01995,['hopelessness']
+P01996,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02050,['hopelessness']
+P02051,"['coping strategy', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'stressful life event']"
+P02052,['mental health issues']
+P02053,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P02054,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02055,"['hopelessness', 'mental health issues']"
+P02056,"['cognitive deficits', 'dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'traumatic experience']"
+P02073,"['interpersonal difficulty', 'low self-esteem', 'mental health issues']"
+P02074,[]
+P02075,[]
+P02076,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02077,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'physical health/characteristic', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'substance use']"
+P02078,[]
+P02079,[]
+P02080,[]
+P02081,"['hopelessness', 'low self-esteem', 'poor social support']"
+P02082,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues']"
+P02083,['prior self-harm or suicidal thought/attempt']
+P02084,[]
+P02114,"['hopelessness', 'meaning in life']"
+P02115,"['mental health issues', 'poor social support']"
+P02116,"['hopelessness', 'mental health issues', 'stressful life event']"
+P02117,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'suicide means (with access)']"
+P02118,"['hopelessness', 'substance use']"
+P02119,[]
+P02120,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues']"
+P02121,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues']"
+P02122,[]
+P02123,"['emotion dysregulation', 'hopelessness', 'mental health issues']"
+P02124,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02181,"['hopelessness', 'low self-esteem', 'mental health issues', 'substance use']"
+P02182,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02183,[]
+P02184,"['hopelessness', 'low self-esteem', 'mental health issues', 'suicide means (with access)']"
+P02185,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P02186,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02187,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02188,"['hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P02189,[]
+P02272,[]
+P02273,[]
+P02274,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility', 'stressful life event', 'suicide means (with access)']"
+P02275,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event', 'suicide means (with access)']"
+P02276,"['hopelessness', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P02277,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility', 'stressful life event', 'suicide means (with access)']"
+P02278,"['emotion dysregulation', 'hopelessness', 'low socio-economic status', 'mental health issues']"
+P02279,"['emotion dysregulation', 'hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P02280,"['hopelessness', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P02281,"['dysfunctional family', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'interpersonal violence', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02282,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'poor social support']"
+P02283,['emotion dysregulation']
+P02284,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02285,[]
+P02286,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P02287,['cognitive deficits']
+P02288,[]
+P02289,[]
+P02290,"['coping strategy', 'emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor school performance', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'stressful life event']"
+P02291,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P02292,[]
+P02293,"['emotion dysregulation', 'hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P02294,[]
+P02438,"['prior self-harm or suicidal thought/attempt', 'substance use']"
+P02439,[]
+P02440,[]
+P02441,"['hopelessness', 'mental health issues']"
+P02442,"['hopelessness', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02443,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P02444,"['hopelessness', 'low self-esteem', 'poor social support', 'prior self-harm or suicidal thought/attempt']"
+P02454,[]
+P02455,[]
+P02456,"['hopelessness', 'mental health issues', 'poor social support']"
+P02457,"['hopelessness', 'low self-esteem', 'mental health issues', 'poor social support', 'suicide means (with access)']"
+P02458,"['hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02459,[]
+P02460,[]
+P02461,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'poor social support']"
+P02462,['psychological capital']
+P02463,"['coping strategy', 'prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P02464,[]
+P02465,[]
+P02466,"['hopelessness', 'poor social support']"
+P02467,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'mental health issues', 'poor school performance']"
+P02492,"['coping strategy', 'hopelessness', 'interpersonal difficulty', 'mental health issues', 'poor social support', 'prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P02493,[]
+P02494,[]
+P02495,[]
+P02496,"['hopelessness', 'interpersonal difficulty', 'low self-esteem', 'meaning in life', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility']"
+P02497,"['emotion dysregulation', 'hopelessness', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P02498,"['hopelessness', 'low self-esteem']"
+P02499,"['emotion dysregulation', 'hopelessness', 'mental health issues']"

@@ -1,0 +1,379 @@
+row_id,risk_level,evidence,factors
+P00008,Ideation,want to kill myself killing myself is best option like killing myself,"['mental health issues', 'stressful life event', 'interpersonal difficulty', 'dysfunctional family', 'emotion dysregulation', 'poor social support', 'hopelessness']"
+P00009,Ideation,want to kill myself killing myself is best option feel like killing myself,"['mental health issues', 'stressful life event', 'interpersonal difficulty', 'dysfunctional family', 'emotion dysregulation', 'poor social support', 'hopelessness']"
+P00010,Ideation,want to kill myself killing myself is killing myself,"['mental health issues', 'stressful life event', 'interpersonal difficulty', 'dysfunctional family', 'emotion dysregulation', 'poor social support', 'hopelessness']"
+P00011,Ideation,want to kill myself killing myself is killing myself,"['mental health issues', 'stressful life event', 'interpersonal difficulty', 'dysfunctional family', 'emotion dysregulation', 'poor social support', 'hopelessness']"
+P00012,Ideation,want to kill myself killing myself is like killing myself,"['mental health issues', 'stressful life event', 'interpersonal difficulty', 'dysfunctional family', 'emotion dysregulation', 'poor social support', 'hopelessness']"
+P00013,Ideation,me feel suicidal,"['interpersonal difficulty', 'dysfunctional family', 'emotion dysregulation', 'poor social support', 'mental health issues']"
+P00014,Ideation,,"['mental health issues', 'dysfunctional family', 'interpersonal violence', 'interpersonal difficulty', 'emotion dysregulation', 'low self-esteem']"
+P00156,Ideation,killing myself not wish to live any,"['traumatic experience', 'hopelessness']"
+P00157,Behavior,means of suicide at roof jump to my death,"['suicide means (with access)', 'sense of responsibility']"
+P00158,Attempt,try,"['hopelessness', 'emotion dysregulation']"
+P00159,Behavior,gather the courage i want to stop living tonight,"['hopelessness', 'low self-esteem']"
+P00160,Behavior,kill myself going to do it tonight,['hopelessness']
+P00161,Behavior,will be dead finally. i have made my decision,"['hopelessness', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P00162,Behavior,going to try tonight,"['stressful life event', 'low self-esteem', 'hopelessness', 'mental health issues']"
+P00163,Attempt,trying tonight alcohol gather the courage to jump,"['substance use', 'suicide means (with access)']"
+P00164,Attempt,attempt,"['interpersonal violence', 'prior self-harm or suicidal thought/attempt']"
+P00222,Indicator,,"['emotion dysregulation', 'hopelessness']"
+P00223,Indicator,,"['coping strategy', 'mental health issues']"
+P00224,Ideation,i die,['poor social support']
+P00225,Ideation,end it,['hopelessness']
+P00226,Ideation,want to be dead,['hopelessness']
+P00227,Indicator,,"['hopelessness', 'mental health issues']"
+P00228,Indicator,,['hopelessness']
+P00229,Indicator,,['poor social support']
+P00230,Indicator,,"['emotion dysregulation', 'mental health issues']"
+P00231,Indicator,,['poor social support']
+P00232,Indicator,,"['low self-esteem', 'hopelessness', 'emotion dysregulation', 'mental health issues']"
+P00233,Ideation,kill myself,"['mental health issues', 'emotion dysregulation']"
+P00273,Ideation,Had Covid easy button,"['physical health/characteristic', 'mental health issues', 'low socio-economic status', 'stressful life event']"
+P00274,Indicator,,['hopelessness']
+P00275,Indicator,,"['low socio-economic status', 'stressful life event']"
+P00276,Behavior,make it the next 60 years,"['emotion dysregulation', 'hopelessness']"
+P00277,Indicator,,['mental health issues']
+P00278,Indicator,,['low socio-economic status']
+P00279,Indicator,,['emotion dysregulation']
+P00280,Indicator,,['hopelessness']
+P00281,Indicator,,['emotion dysregulation']
+P00282,Indicator,,['emotion dysregulation']
+P00283,Behavior,my last up in heaven tomorrow,['hopelessness']
+P00284,Behavior,ready for it to be the last end now good,"['stressful life event', 'low socio-economic status']"
+P00351,Indicator,,"['emotion dysregulation', 'low self-esteem']"
+P00352,Attempt,fail a suicide attempt,['prior self-harm or suicidal thought/attempt']
+P00353,Behavior,asphyxiation,"['suicide means (with access)', 'sense of responsibility']"
+P00354,Indicator,,"['emotion dysregulation', 'low self-esteem', 'physical health/characteristic']"
+P00355,Indicator,,['coping strategy']
+P00356,Indicator,,"['emotion dysregulation', 'low self-esteem', 'cognitive deficits']"
+P00357,Attempt,"I just broke, hit myself round the face a couple of times someone just kill me","['mental health issues', 'emotion dysregulation']"
+P00358,Ideation,I want to go feel like this is the only way out,"['poor school performance', 'low self-esteem', 'sense of responsibility', 'hopelessness']"
+P00359,Attempt,"I got stabbed, I think I did it","['mental health issues', 'emotion dysregulation']"
+P00360,Ideation,suicidal,"['emotion dysregulation', 'physical health/characteristic']"
+P00361,Attempt,into drinking it by hurting myself drank tried to do some revision,"['emotion dysregulation', 'prior self-harm or suicidal thought/attempt', 'mental health issues']"
+P00362,Indicator,,"['emotion dysregulation', 'mental health issues', 'sense of responsibility', 'physical health/characteristic']"
+P00525,Behavior,front jump from it suicide methods,"['mental health issues', 'emotion dysregulation', 'suicide means (with access)', 'cognitive deficits']"
+P00526,Attempt,about committing suicide tried to commit suicide multiple times,['mental health issues']
+P00527,Behavior,urges to jump out of my decently big window,"['mental health issues', 'suicide means (with access)']"
+P00528,Indicator,,"['dysfunctional family', 'interpersonal violence', 'emotion dysregulation']"
+P00529,Indicator,,['low self-esteem']
+P00530,Behavior,finished,"['poor school performance', 'emotion dysregulation']"
+P00531,Indicator,,['emotion dysregulation']
+P00532,Ideation,feel suicidal tonight,['hopelessness']
+P00533,Indicator,,"['interpersonal difficulty', 'stressful life event']"
+P00534,Ideation,more suicidal,"['interpersonal violence', 'interpersonal difficulty', 'stressful life event', 'mental health issues']"
+P00535,Ideation,die,"['low self-esteem', 'hopelessness']"
+P00536,Indicator,,"['hopelessness', 'sense of responsibility']"
+P00537,Ideation,will to live,"['interpersonal difficulty', 'hopelessness']"
+P00538,Behavior,EASY WAY TO KILL YOURSELF,['hopelessness']
+P00539,Indicator,,"['stressful life event', 'interpersonal difficulty', 'hopelessness']"
+P00540,Indicator,,"['poor social support', 'low self-esteem', 'interpersonal difficulty', 'emotion dysregulation', 'stressful life event']"
+P00541,Indicator,,['hopelessness']
+P00542,Behavior,another statistic,['hopelessness']
+P00543,Ideation,,['hopelessness']
+P00544,Behavior,big written out a few notes self harm,"['poor social support', 'low self-esteem', 'prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P00545,Ideation,Ready to end it,"['hopelessness', 'mental health issues']"
+P00546,Behavior,bottle of pill consumed as much as I could,"['prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P00547,Attempt,tried to hang myself the next day punching cut to 2 of my knuckles are actually broke tied a noose all,"['dysfunctional family', 'interpersonal violence', 'prior self-harm or suicidal thought/attempt', 'traumatic experience', 'mental health issues', 'suicide means (with access)']"
+P00548,Behavior,tying the noose now,"['mental health issues', 'hopelessness', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P00704,Behavior,twist the knife more have a heart attack,"['mental health issues', 'traumatic experience', 'hopelessness', 'physical health/characteristic', 'poor social support']"
+P00705,Indicator,,"['interpersonal difficulty', 'low self-esteem', 'traumatic experience', 'mental health issues']"
+P00706,Indicator,,"['poor social support', 'traumatic experience', 'dysfunctional family', ""exposure to others' suicide"", 'stressful life event', 'interpersonal violence']"
+P00707,Indicator,,"['interpersonal difficulty', 'poor social support', 'hopelessness']"
+P00708,Ideation,estate,"['stressful life event', 'poor social support', 'dysfunctional family', 'interpersonal difficulty', 'hopelessness']"
+P00709,Behavior,my will slept with my pistol last week,"['traumatic experience', 'interpersonal difficulty', 'poor social support', 'suicide means (with access)', 'hopelessness']"
+P00710,Behavior,punching the counter as hard as I could hitting myself in the legs with the rubber mallet around,"['emotion dysregulation', 'prior self-harm or suicidal thought/attempt', 'mental health issues']"
+P00810,Behavior,buy a glock and shoot myself in the forest,['suicide means (with access)']
+P00811,Ideation,shoot my fucking brains out,"['coping strategy', 'stressful life event', 'interpersonal difficulty', 'emotion dysregulation', 'hopelessness']"
+P00812,Indicator,,"['low self-esteem', 'mental health issues']"
+P00813,Behavior,buy a gun and kill myself in the forest,"['physical health/characteristic', 'interpersonal difficulty', 'stressful life event']"
+P00814,Behavior,shoot myself,['poor social support']
+P00815,Ideation,,"['hopelessness', 'low self-esteem']"
+P00816,Behavior,get one soon,['hopelessness']
+P00940,Behavior,plan on killing myself soon,"['mental health issues', 'stressful life event', 'emotion dysregulation', 'hopelessness']"
+P00941,Behavior,plan on killing myself soon,"['mental health issues', 'stressful life event', 'emotion dysregulation', 'hopelessness']"
+P00942,Behavior,plan on killing myself soon,"['mental health issues', 'stressful life event', 'emotion dysregulation', 'hopelessness']"
+P00943,Behavior,Gonna die soon plan on killing myself soon buy a shotgun,"['poor social support', 'mental health issues', 'suicide means (with access)', 'stressful life event']"
+P00944,Behavior,Gonna die soon plan on killing myself soon buy a shotgun,"['poor social support', 'mental health issues', 'suicide means (with access)', 'stressful life event']"
+P00945,Behavior,Gonna kill myself soon plan on killing myself soon buy a shotgun train tracks,"['poor social support', 'mental health issues', 'suicide means (with access)', 'stressful life event']"
+P00946,Behavior,Gonna die real soon plan on killing myself soon buy a shotgun train tracks,"['poor social support', 'mental health issues', 'suicide means (with access)', 'stressful life event']"
+P00947,Behavior,Gonna die soon plan on killing myself soon buy a shotgun train tracks,"['poor social support', 'mental health issues', 'suicide means (with access)', 'stressful life event']"
+P01053,Behavior,tonight a blade beside me,"['low self-esteem', 'sense of responsibility', 'suicide means (with access)']"
+P01054,Ideation,go back and stop myself,"['sense of responsibility', 'low self-esteem', 'mental health issues', 'emotion dysregulation']"
+P01055,Behavior,stab and beat the shit out of myself bullet in my head,"['low self-esteem', 'prior self-harm or suicidal thought/attempt', 'sense of responsibility']"
+P01056,Ideation,press and drop dead,['hopelessness']
+P01057,Attempt,found some random pills put them in my mouth and spat them out,"['prior self-harm or suicidal thought/attempt', 'low self-esteem', 'sense of responsibility', 'suicide means (with access)']"
+P01058,Behavior,took these pills about 7 pills,"['prior self-harm or suicidal thought/attempt', 'substance use', 'physical health/characteristic']"
+P01059,Behavior,written a note,"['sense of responsibility', 'prior self-harm or suicidal thought/attempt']"
+P01060,Ideation,i dying,['prior self-harm or suicidal thought/attempt']
+P01061,Behavior,overdose on valerian root,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P01062,Behavior,die from 5 valerian root pills,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P01063,Attempt,5 valerian root pills and 3 took them like 2-3 hours ago,"['suicide means (with access)', 'physical health/characteristic', 'prior self-harm or suicidal thought/attempt']"
+P01064,Behavior,taken more,"['low self-esteem', 'sense of responsibility', 'hopelessness']"
+P01065,Ideation,died kills me slowly,"['low self-esteem', 'mental health issues', 'emotion dysregulation']"
+P01066,Behavior,bath i have a blade,"['low self-esteem', 'suicide means (with access)']"
+P01117,Attempt,I'm overdosing,"['substance use', 'prior self-harm or suicidal thought/attempt']"
+P01118,Behavior,do suicide by cop,"['hopelessness', 'suicide means (with access)']"
+P01119,Attempt,overdosing,"['stressful life event', 'substance use', 'prior self-harm or suicidal thought/attempt']"
+P01120,Behavior,about to overdose,"['poor social support', 'substance use', 'prior self-harm or suicidal thought/attempt']"
+P01121,Behavior,about to overdose,"['poor social support', 'substance use', 'prior self-harm or suicidal thought/attempt']"
+P01122,Attempt,just overdosed They caused my suicide,"['interpersonal difficulty', 'substance use', 'prior self-harm or suicidal thought/attempt']"
+P01123,Ideation,being driven to suicide,"['stressful life event', 'hopelessness']"
+P01124,Attempt,overdosing until I'm dead,"['substance use', 'prior self-harm or suicidal thought/attempt']"
+P01125,Behavior,planning to overdose,"['interpersonal difficulty', 'poor social support', 'substance use', 'prior self-harm or suicidal thought/attempt']"
+P01126,Behavior,about to overdose,"['hopelessness', 'substance use', 'prior self-harm or suicidal thought/attempt']"
+P01127,Behavior,planning to overdose,"['substance use', 'prior self-harm or suicidal thought/attempt']"
+P01128,Indicator,,"['mental health issues', 'hopelessness']"
+P01129,Behavior,drug myself to death,"['substance use', 'prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01130,Attempt,overdosed,"['substance use', 'prior self-harm or suicidal thought/attempt']"
+P01131,Attempt,just overdosed again,"['substance use', 'prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P01132,Ideation,,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01133,Indicator,,['emotion dysregulation']
+P01134,Behavior,about to overdose,"['substance use', 'prior self-harm or suicidal thought/attempt']"
+P01174,Indicator,,"['low self-esteem', 'interpersonal difficulty']"
+P01175,Ideation,suicidal,['prior self-harm or suicidal thought/attempt']
+P01176,Ideation,life is going to end in lonelynes and suicide,"['low self-esteem', 'poor social support', 'hopelessness']"
+P01177,Ideation,should be dead,"['coping strategy', 'poor social support', 'low self-esteem']"
+P01178,Ideation,I should die,"['poor social support', 'low self-esteem', 'interpersonal difficulty', 'hopelessness']"
+P01179,Behavior,gonna attempt to kill myself on august 18th,"['interpersonal difficulty', 'low self-esteem', 'poor social support', 'hopelessness']"
+P01180,Behavior,dead probably kill myself in august,"['low self-esteem', 'sense of responsibility', 'interpersonal difficulty', 'poor social support', 'hopelessness']"
+P01181,Behavior,Guns,['coping strategy']
+P01282,Behavior,stabbing myself to stab myself so many times,"['suicide means (with access)', 'poor social support', 'dysfunctional family', 'interpersonal violence', 'low self-esteem', 'sense of responsibility']"
+P01283,Behavior,stab myself,"['suicide means (with access)', 'dysfunctional family']"
+P01284,Behavior,the knife deep,"['prior self-harm or suicidal thought/attempt', 'suicide means (with access)']"
+P01285,Ideation,NEED TO DIE NEED A WAY TO DIE,"['hopelessness', 'emotion dysregulation']"
+P01286,Behavior,way jump off tried running into light traffic WAY TO KILL MYS,"[""exposure to others' suicide"", 'poor social support', 'suicide means (with access)']"
+P01287,Attempt,SUPPOSED TO KILO MYSELF TWO KILLING MYSELF,"['hopelessness', 'emotion dysregulation']"
+P01288,Ideation,jump into extremely busy traffic and get run over so many times I die die finally,"['suicide means (with access)', 'hopelessness']"
+P01289,Behavior,will be the final time stab myself in the heart pull the knife out,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P01290,Ideation,took one and a half bottles of my wait til I die from,"['prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P01360,Ideation,want to kill myself,['hopelessness']
+P01361,Behavior,week easy and less painful methods,['hopelessness']
+P01362,Indicator,,['hopelessness']
+P01363,Ideation,am going to end it soon,"['low self-esteem', 'poor social support', 'hopelessness']"
+P01364,Indicator,,['hopelessness']
+P01365,Behavior,do self harm,"['prior self-harm or suicidal thought/attempt', 'low self-esteem', 'interpersonal violence']"
+P01366,Indicator,,"['low socio-economic status', 'interpersonal violence', 'low self-esteem', 'hopelessness']"
+P01367,Behavior,can freely die now will die now,['hopelessness']
+P01368,Behavior,planned to die on 2nd May,"['low self-esteem', 'hopelessness']"
+P01369,Behavior,cancelled my suicide plan,['prior self-harm or suicidal thought/attempt']
+P01370,Ideation,die,"['physical health/characteristic', 'mental health issues', 'emotion dysregulation']"
+P01371,Behavior,jump off my balcony,"['poor social support', 'dysfunctional family', 'mental health issues', 'cognitive deficits', 'suicide means (with access)', 'poor school performance']"
+P01372,Indicator,,"['low self-esteem', 'emotion dysregulation']"
+P01373,Indicator,,"['hopelessness', 'emotion dysregulation']"
+P01374,Indicator,,['hopelessness']
+P01375,Ideation,explod,"['physical health/characteristic', 'emotion dysregulation']"
+P01376,Indicator,,"['hopelessness', 'mental health issues']"
+P01377,Indicator,,"['coping strategy', 'emotion dysregulation']"
+P01378,Indicator,,"['hopelessness', 'emotion dysregulation']"
+P01463,Indicator,,"['poor social support', 'interpersonal difficulty', 'emotion dysregulation']"
+P01464,Indicator,,"['poor social support', 'interpersonal difficulty', 'low self-esteem']"
+P01465,Indicator,,"['poor social support', 'interpersonal difficulty', 'hopelessness']"
+P01466,Indicator,,"['poor social support', 'interpersonal difficulty', 'hopelessness']"
+P01467,Indicator,,"['emotion dysregulation', 'hopelessness']"
+P01468,Indicator,,"['low socio-economic status', 'mental health issues', 'hopelessness']"
+P01469,Indicator,,"['low socio-economic status', 'mental health issues', 'hopelessness']"
+P01470,Ideation,kill it,"['low self-esteem', 'hopelessness']"
+P01478,Indicator,,[]
+P01479,Ideation,being suicidal tried killing herself 4 years ago attempted in january,"['poor social support', 'interpersonal difficulty', 'low self-esteem', ""exposure to others' suicide""]"
+P01480,Behavior,,"['interpersonal difficulty', 'poor social support', 'emotion dysregulation', 'low self-esteem']"
+P01481,Indicator,,"['low self-esteem', 'coping strategy']"
+P01482,Attempt,,['low self-esteem']
+P01483,Indicator,,"['poor social support', 'hopelessness']"
+P01484,Behavior,,['prior self-harm or suicidal thought/attempt']
+P01485,Ideation,suicide hotline,"['poor social support', 'coping strategy', 'prior self-harm or suicidal thought/attempt']"
+P01486,Indicator,,"['interpersonal difficulty', 'low self-esteem', 'poor social support']"
+P01487,Behavior,find my exacto knife,['suicide means (with access)']
+P01488,Ideation,imagine dying want to kill myself don’t want to exist,"['low self-esteem', 'emotion dysregulation']"
+P01489,Ideation,end their life,"['dysfunctional family', 'interpersonal violence', 'low self-esteem', 'sense of responsibility']"
+P01490,Indicator,,"['poor social support', 'coping strategy']"
+P01491,Behavior,,['low self-esteem']
+P01492,Behavior,currently planning for november 1st,"['interpersonal difficulty', 'prior self-harm or suicidal thought/attempt']"
+P01493,Ideation,kill myself,"['poor social support', 'low self-esteem', 'hopelessness']"
+P01494,Indicator,,"['poor social support', 'interpersonal difficulty']"
+P01545,Ideation,to alcohol and die,"['substance use', 'dysfunctional family', ""exposure to others' suicide"", 'poor school performance', 'low self-esteem', 'mental health issues', 'hopelessness']"
+P01546,Ideation,wanna die constantly wanna die didn't have to be Why did I have to make it,"['hopelessness', 'emotion dysregulation', 'substance use', 'low self-esteem']"
+P01547,Ideation,want to die,"['substance use', 'mental health issues', 'poor social support', 'hopelessness']"
+P01548,Ideation,suicidal thoughts and feelings,"['low self-esteem', 'mental health issues', 'hopelessness']"
+P01549,Ideation,been close,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P01550,Ideation,almost everyday my body is screaming af me to kill myself suicidal thoughts,"['mental health issues', 'substance use', 'hopelessness']"
+P01551,Attempt,almost killed myself last month,"['poor school performance', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P01552,Indicator,,"['poor social support', 'mental health issues', 'low self-esteem', 'interpersonal difficulty', 'hopelessness']"
+P01583,Indicator,,"['poor social support', 'hopelessness']"
+P01584,Ideation,me suicidal,"['poor social support', 'hopelessness', 'emotion dysregulation']"
+P01585,Indicator,,"['emotion dysregulation', 'hopelessness']"
+P01586,Ideation,die,"['poor social support', 'hopelessness']"
+P01587,Attempt,Tried to choke myself,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P01588,Indicator,,"['physical health/characteristic', 'mental health issues']"
+P01589,Attempt,Tried to choke myself again and almost passed out,['prior self-harm or suicidal thought/attempt']
+P01590,Indicator,,"['low self-esteem', 'mental health issues']"
+P01591,Indicator,,['hopelessness']
+P01592,Ideation,DON'T WANT TO LIVE ANYMORE,['hopelessness']
+P01593,Indicator,,['hopelessness']
+P01594,Ideation,want to kill myself,"['hopelessness', 'prior self-harm or suicidal thought/attempt', 'mental health issues']"
+P01595,Indicator,,"['low self-esteem', 'interpersonal difficulty', 'emotion dysregulation']"
+P01596,Indicator,,"['dysfunctional family', 'interpersonal violence', 'hopelessness']"
+P01597,Ideation,wish i was dead,"['emotion dysregulation', 'mental health issues']"
+P01598,Indicator,,"['low self-esteem', 'interpersonal difficulty', 'poor social support', 'hopelessness']"
+P01599,Behavior,want to kms shoot myself in the head,"['mental health issues', 'emotion dysregulation']"
+P01600,Ideation,want to die i just want fucking die,"['hopelessness', 'emotion dysregulation']"
+P01601,Ideation,,"['emotion dysregulation', 'hopelessness']"
+P01602,Behavior,thinking of jumping out right now land on my head,"['suicide means (with access)', 'sense of responsibility']"
+P01646,Behavior,buy rope,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P01647,Ideation,kill myself,"['mental health issues', 'interpersonal difficulty']"
+P01648,Attempt,Thinking of attempting now,['prior self-harm or suicidal thought/attempt']
+P01649,Ideation,with,"['interpersonal violence', 'prior self-harm or suicidal thought/attempt']"
+P01650,Indicator,,['hopelessness']
+P01651,Ideation,driving me to suicide,['hopelessness']
+P01652,Indicator,,['emotion dysregulation']
+P01653,Ideation,kms,['hopelessness']
+P01654,Indicator,,"['dysfunctional family', 'emotion dysregulation']"
+P01655,Ideation,want to kill myself,['hopelessness']
+P01656,Behavior,rope,['suicide means (with access)']
+P01657,Ideation,going to suicide,['hopelessness']
+P01658,Indicator,,"['poor social support', 'low self-esteem', 'hopelessness']"
+P01659,Ideation,,['hopelessness']
+P01660,Behavior,about to attempt,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01661,Behavior,try to kill myself,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01662,Ideation,kill myself,['hopelessness']
+P01663,Ideation,kill myself,['hopelessness']
+P01664,Ideation,kill myself,['interpersonal difficulty']
+P01665,Behavior,,['prior self-harm or suicidal thought/attempt']
+P01666,Attempt,about to attempt,['prior self-harm or suicidal thought/attempt']
+P01667,Indicator,,['hopelessness']
+P01668,Ideation,gonna kill myself,['hopelessness']
+P01669,Attempt,going off,['interpersonal difficulty']
+P01670,Indicator,,"['traumatic experience', 'emotion dysregulation']"
+P01671,Ideation,,['hopelessness']
+P01672,Behavior,about to attempt. Goodbye,['prior self-harm or suicidal thought/attempt']
+P01673,Ideation,before I suicide,['hopelessness']
+P01772,Indicator,,"['meaning in life', 'hopelessness']"
+P01773,Ideation,,"['meaning in life', 'hopelessness']"
+P01774,Ideation,want to die so fucking bad just kill me tonight killing myself,"['low self-esteem', 'mental health issues', 'emotion dysregulation', 'interpersonal difficulty']"
+P01775,Ideation,thought of suicide just kill me tonight killing myself,"['hopelessness', 'low self-esteem', 'mental health issues', 'emotion dysregulation', 'interpersonal difficulty']"
+P01776,Ideation,commit suicide,"['interpersonal difficulty', 'emotion dysregulation', 'hopelessness']"
+P01777,Behavior,set my date for November 14th handing in my 17 week notice,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P01778,Ideation,to fucking disappear,['hopelessness']
+P01779,Indicator,,"['emotion dysregulation', 'low self-esteem', 'hopelessness']"
+P01780,Indicator,,['hopelessness']
+P01781,Behavior,try to kill myself tonight,"['low self-esteem', 'hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01782,Ideation,someone would assassinate me kill myself,['hopelessness']
+P01783,Indicator,,['hopelessness']
+P01784,Behavior,jumping from bridge soon,"['low self-esteem', 'interpersonal violence', 'suicide means (with access)', 'hopelessness', 'sexual orientation related issues']"
+P01785,Behavior,water bridges not golden gate bridge,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P01786,Behavior,Bridge water bridge,['suicide means (with access)']
+P01787,Behavior,looking for water bridges bridge with no fences,"['low self-esteem', 'mental health issues', 'interpersonal violence', 'suicide means (with access)', 'hopelessness']"
+P01788,Ideation,going to a bridge disapear,"['sexual orientation related issues', 'interpersonal violence', 'suicide means (with access)', 'hopelessness']"
+P01789,Ideation,wishes they were not alive,['hopelessness']
+P01790,Ideation,wish i was never born,['hopelessness']
+P01848,Behavior,killing myself in a few days,"['hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01849,Behavior,planning to end my life,"['poor social support', 'hopelessness', 'prior self-harm or suicidal thought/attempt']"
+P01850,Ideation,no suicide commit suicide,['emotion dysregulation']
+P01851,Attempt,finally doing a second attempt tomorrow,['prior self-harm or suicidal thought/attempt']
+P01852,Ideation,suicidal feeling really suicidal mind about killing myself,"['coping strategy', 'mental health issues', 'prior self-harm or suicidal thought/attempt', 'poor social support']"
+P01853,Behavior,,"['prior self-harm or suicidal thought/attempt', 'traumatic experience', 'interpersonal violence', 'hopelessness']"
+P01854,Ideation,cut ties want to commit suicide so much cut,"['dysfunctional family', 'interpersonal violence', 'traumatic experience', 'mental health issues', 'coping strategy']"
+P01983,Indicator,,"['interpersonal difficulty', 'mental health issues']"
+P01984,Indicator,,['poor social support']
+P01985,Indicator,,"['traumatic experience', 'emotion dysregulation']"
+P01986,Indicator,,"['interpersonal difficulty', 'emotion dysregulation']"
+P01987,Ideation,suicidal,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P01988,Ideation,commit suicide,"['emotion dysregulation', 'interpersonal violence']"
+P01989,Indicator,,['hopelessness']
+P01990,Indicator,,['emotion dysregulation']
+P01991,Attempt,suicide attempts or self harm,"['emotion dysregulation', 'mental health issues', 'coping strategy']"
+P01992,Indicator,,['stressful life event']
+P01993,Indicator,,['poor school performance']
+P01994,Indicator,,"['mental health issues', 'physical health/characteristic']"
+P01995,Indicator,,"['emotion dysregulation', 'hopelessness']"
+P01996,Ideation,until I die,"['emotion dysregulation', 'hopelessness', 'stressful life event']"
+P02050,Indicator,,"['emotion dysregulation', 'low self-esteem']"
+P02051,Indicator,,['emotion dysregulation']
+P02052,Indicator,,['mental health issues']
+P02053,Ideation,want to die,['hopelessness']
+P02054,Ideation,touch myself I want to kill myself,"['traumatic experience', 'interpersonal violence', 'hopelessness']"
+P02055,Ideation,my ability to end everything,"['interpersonal difficulty', 'mental health issues']"
+P02056,Ideation,want to hurt kill myself want it to go away,"['emotion dysregulation', 'prior self-harm or suicidal thought/attempt', 'mental health issues', 'dysfunctional family']"
+P02073,Indicator,,"['interpersonal difficulty', 'low self-esteem']"
+P02074,Attempt,,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P02075,Ideation,just want to die knife in entering,"['traumatic experience', 'interpersonal violence', 'mental health issues', 'low self-esteem']"
+P02076,Behavior,cut into my arm cut into me,['prior self-harm or suicidal thought/attempt']
+P02077,Behavior,my slit wrists,"['poor social support', 'dysfunctional family', 'low self-esteem', 'prior self-harm or suicidal thought/attempt']"
+P02078,Behavior,wanna cut my stomach open and take out my organs,"['physical health/characteristic', 'low self-esteem', 'mental health issues', 'prior self-harm or suicidal thought/attempt']"
+P02079,Indicator,,"['mental health issues', 'emotion dysregulation', 'interpersonal violence', 'dysfunctional family']"
+P02080,Behavior,slit my wrists open my throat,"['dysfunctional family', 'interpersonal violence', 'traumatic experience', 'low self-esteem', 'suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P02081,Indicator,,"['poor social support', 'low self-esteem', 'interpersonal difficulty']"
+P02082,Indicator,,['emotion dysregulation']
+P02083,Behavior,I could kill myself,"['prior self-harm or suicidal thought/attempt', 'poor school performance']"
+P02084,Ideation,want to die,"['traumatic experience', 'interpersonal violence', 'mental health issues', 'hopelessness']"
+P02114,Indicator,,"['meaning in life', 'hopelessness']"
+P02115,Indicator,,['stressful life event']
+P02116,Indicator,,['stressful life event']
+P02117,Indicator,,"['mental health issues', 'interpersonal violence', 'poor school performance']"
+P02118,Indicator,,"['meaning in life', 'hopelessness']"
+P02119,Indicator,,['meaning in life']
+P02120,Indicator,,"['meaning in life', 'stressful life event']"
+P02121,Indicator,,"['meaning in life', 'stressful life event']"
+P02122,Indicator,,[]
+P02123,Indicator,,['hopelessness']
+P02124,Indicator,,['hopelessness']
+P02181,Ideation,,"['meaning in life', 'low self-esteem', 'hopelessness']"
+P02182,Behavior,take a knife and put it right through my fucking heart,"['hopelessness', 'suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P02183,Ideation,want to be gone want to die,"['hopelessness', 'low self-esteem', 'substance use']"
+P02184,Ideation,want to fade away I want to be gone,"['physical health/characteristic', 'low self-esteem', 'hopelessness', 'meaning in life']"
+P02185,Behavior,drive straight into a tree,"['hopelessness', 'substance use', 'low self-esteem']"
+P02186,Ideation,want to die snap,"['hopelessness', 'emotion dysregulation']"
+P02187,Ideation,want to die,"['physical health/characteristic', 'hopelessness']"
+P02188,Ideation,,['hopelessness']
+P02189,Ideation,when does it end,['hopelessness']
+P02272,Behavior,carbon monoxide poisoning inside a car across working on my suicide note all,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt', 'low self-esteem', 'sense of responsibility', 'hopelessness']"
+P02273,Behavior,drafting my note carbon monoxide poisoning,"['sense of responsibility', 'low self-esteem', 'suicide means (with access)', 'prior self-harm or suicidal thought/attempt', 'mental health issues']"
+P02274,Ideation,'m suicidal feeling suicidal,"['sense of responsibility', 'low socio-economic status', 'low self-esteem', 'mental health issues', 'emotion dysregulation']"
+P02275,Ideation,I'm suicidal feeling suicidal,"['poor social support', 'interpersonal difficulty', 'sense of responsibility', 'low socio-economic status', 'stressful life event']"
+P02276,Ideation,suicidal pass away,"['low socio-economic status', 'hopelessness', 'emotion dysregulation']"
+P02277,Behavior,"knuckles ways to go: jumping in front of a car, bleeding out, hanging, ODing, carbon monoxide scraping knuckles cutting with one runs me over","['prior self-harm or suicidal thought/attempt', 'low self-esteem', 'low socio-economic status', 'suicide means (with access)']"
+P02278,Ideation,were suicidal want to kill yourself to off yourself,"['low socio-economic status', 'hopelessness']"
+P02279,Ideation,assisted suicide,['hopelessness']
+P02280,Attempt,Started self harming again after 4,"['prior self-harm or suicidal thought/attempt', 'emotion dysregulation']"
+P02281,Ideation,shoot me,"['suicide means (with access)', 'hopelessness']"
+P02282,Indicator,,"['poor social support', 'interpersonal difficulty']"
+P02283,Behavior,how long it lasts. 4 days is the record to beat,['emotion dysregulation']
+P02284,Behavior,Started my suicide note today primary goal,['prior self-harm or suicidal thought/attempt']
+P02285,Ideation,I think it would be better if I was gone was suicidal killed myself,"['mental health issues', 'dysfunctional family', 'sense of responsibility', 'low self-esteem']"
+P02286,Behavior,thinking of offing myself before then Fuck the note,"['poor school performance', 'prior self-harm or suicidal thought/attempt']"
+P02287,Behavior,another method I could try Being run over by a train the schedule and figure out how to sneak my dad's car in the middle of the night,['suicide means (with access)']
+P02288,Behavior,Method of suicide hanging method being run over by a train is better,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P02289,Ideation,wanna kill myself,"['hopelessness', 'mental health issues', 'emotion dysregulation', 'suicide means (with access)']"
+P02290,Ideation,told myself I would kill myself,"['stressful life event', 'poor school performance', 'poor social support', 'dysfunctional family', 'low socio-economic status', 'mental health issues']"
+P02291,Behavior,want to do it another week,"['sense of responsibility', 'low self-esteem', 'hopelessness']"
+P02292,Indicator,,"['poor school performance', 'low self-esteem', 'interpersonal violence', 'physical health/characteristic', 'dysfunctional family']"
+P02293,Behavior,running want tying the jump rope around my neck and attaching it to a beam protruding from the top of our house,"['low self-esteem', 'interpersonal difficulty', 'poor social support', 'suicide means (with access)', 'poor school performance']"
+P02294,Indicator,,"['stressful life event', 'low socio-economic status', 'hopelessness']"
+P02438,Behavior,chain smoke cigarettes in suicide chain smoke cigarettes,"['suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P02439,Indicator,,"['prior self-harm or suicidal thought/attempt', 'mental health issues']"
+P02440,Attempt,successful attempt,['mental health issues']
+P02441,Ideation,death to bring death to themselves,"['meaning in life', 'hopelessness']"
+P02442,Ideation,die in my sleep,"['mental health issues', 'hopelessness']"
+P02443,Behavior,want to cut to end my life shallow cut or bruise,['prior self-harm or suicidal thought/attempt']
+P02444,Ideation,die in their sleep,['hopelessness']
+P02454,Behavior,cutting myself again,"['poor social support', 'poor school performance', 'dysfunctional family', 'low self-esteem', 'prior self-harm or suicidal thought/attempt', 'substance use', 'hopelessness']"
+P02455,Behavior,I'm going to end it this winter end it waiting for death for,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P02456,Ideation,I wish I could experience it once die happily,"['poor social support', 'hopelessness']"
+P02457,Ideation,do it already,['hopelessness']
+P02458,Indicator,,"['low self-esteem', 'meaning in life', 'hopelessness']"
+P02459,Ideation,kill me for death going to end it,"['low self-esteem', 'poor school performance', 'hopelessness']"
+P02460,Ideation,wish I'd just drop dead want to end it already. I really wish I never existed,"['meaning in life', 'poor school performance', 'hopelessness']"
+P02461,Indicator,,"['hopelessness', 'emotion dysregulation', 'mental health issues']"
+P02462,Indicator,,"['interpersonal difficulty', 'emotion dysregulation', 'substance use']"
+P02463,Behavior,and a blade,"['prior self-harm or suicidal thought/attempt', 'substance use', 'suicide means (with access)']"
+P02464,Indicator,,"['poor social support', 'emotion dysregulation', 'interpersonal difficulty']"
+P02465,Ideation,,"['poor social support', 'low self-esteem', 'dysfunctional family']"
+P02466,Indicator,,"['poor social support', 'low self-esteem', 'hopelessness']"
+P02467,Ideation,impulsive and suicidal away,"['mental health issues', 'poor school performance', 'interpersonal violence', 'poor social support', 'stressful life event', 'hopelessness']"
+P02492,Behavior,suicidal thoughts was suicidal suicide need to do it nowbit,"['interpersonal difficulty', 'suicide means (with access)', 'prior self-harm or suicidal thought/attempt']"
+P02493,Behavior,end my life buying pills and taking them to die,['emotion dysregulation']
+P02494,Behavior,Suicide note my note leave a note,"['prior self-harm or suicidal thought/attempt', 'sense of responsibility']"
+P02495,Ideation,suicide r/suicidebereavement,['coping strategy']
+P02496,Ideation,,"['prior self-harm or suicidal thought/attempt', 'hopelessness']"
+P02497,Indicator,,"['coping strategy', 'hopelessness']"
+P02498,Indicator,,['stressful life event']
+P02499,Ideation,suicidal,['interpersonal difficulty']

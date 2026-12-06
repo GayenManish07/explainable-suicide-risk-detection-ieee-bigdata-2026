@@ -1,0 +1,28 @@
+The patient has expressed a clear intention to attempt suicide tonight, showing strong ideation and planning. They are experiencing significant emotional distress, low self-esteem, and a sense of responsibility towards their mother’s well-being, indicating a high risk of behavior.
+---PROFILE_DELIMITER---
+The patient continues to express overwhelming emotional distress, feelings of hopelessness, and a sense of being overwhelmed by thoughts and emotions. They show a strong desire to die but fear of the process, indicating ideation without a clear plan or intent to act.
+---PROFILE_DELIMITER---
+The patient continues to struggle with overwhelming emotional distress, self-loathing, and a sense of worthlessness. They express ideation of suicide and a desire to harm themselves, while also indicating a wish to live but feeling it would be unfair to others, reflecting a complex mix of ideation and potential for behavior.
+---PROFILE_DELIMITER---
+The patient continues to struggle with overwhelming emotional distress, self-loathing, and a sense of worthlessness, expressing ideation of suicide and a desire to harm themselves, while also indicating a wish to live but feeling it would be unfair to others, reflecting a complex mix of ideation and potential for behavior.
+---PROFILE_DELIMITER---
+The patient continues to struggle with overwhelming emotional distress, self-loathing, and a sense of worthlessness, expressing ideation of suicide and a desire to harm themselves, while also indicating a lack of desire to follow through with such actions. They acknowledge the support of others but feel unworthy of it, reflecting low self-esteem and hopelessness.
+---PROFILE_DELIMITER---
+The patient continues to experience emotional distress, self-loathing, and a sense of worthlessness, with recent behavior indicating ideation of suicide but no clear intent to attempt. They are questioning the validity of their physical symptoms after ingesting pills, suggesting ongoing emotional dysregulation and low self-esteem.
+---PROFILE_DELIMITER---
+The patient has recently experienced a decrease in suicidal ideation, expressing a lack of intent to die at the moment. However, they still refer to dying and have a history of emotional distress, self-loathing, and low self-esteem.
+---PROFILE_DELIMITER---
+The patient is currently experiencing confusion and anxiety, possibly due to emotional distress and low self-esteem, after a period of decreased suicidal ideation. They are not expressing any clear intent to harm themselves but are questioning their own well-being.
+---PROFILE_DELIMITER---
+The patient has shown increased confusion and anxiety, possibly due to emotional distress and low self-esteem, following a period of decreased suicidal ideation. They are now questioning the safety of valerian root, which indicates they may be considering self-harm or suicide, suggesting a behavior level of risk.
+---PROFILE_DELIMITER---
+The patient's psychological state has shifted from decreased suicidal ideation to increased concern about the lethality of herbal supplements and unknown pills, indicating a behavior level of risk and access to potential means of self-harm.
+---PROFILE_DELIMITER---
+The patient's psychological state has escalated from decreased suicidal ideation to increased concern about the lethality of unknown pills, indicating a behavior level of risk and access to potential means of self-harm. They are experiencing physical symptoms such as nausea and are seeking confirmation on their safety.
+---PROFILE_DELIMITER---
+The patient's psychological state has progressed from ideation to a more active consideration of self-harm, with a history of previous attempts and current feelings of low self-worth and emotional dysregulation. They are experiencing significant distress and are at risk of further self-harm.
+---PROFILE_DELIMITER---
+The patient continues to express intense feelings of worthlessness and a strong desire to die, indicating ideation. They also report ongoing struggles with OCD and emotional dysregulation, suggesting a continued high risk of self-harm.
+---PROFILE_DELIMITER---
+The patient continues to express feelings of worthlessness and a strong desire to die, along with ongoing struggles with OCD and emotional dysregulation. They show ambivalence towards self-harm, indicating ideation.
+---PROFILE_DELIMITER---
