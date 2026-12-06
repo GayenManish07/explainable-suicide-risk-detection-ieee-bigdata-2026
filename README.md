@@ -8,7 +8,11 @@ All local training and inference pipelines were engineered and benchmarked on a 
 
 ## Competition Results & Recognition
 
-Team **Travelling Salesman** achieved a best evaluated **Composite Score of 0.6637** (`Subtask 1: 0.7275 | Subtask 2: 0.5149`, **Rank #40** on the leaderboard excerpt below), while our best fully automated local-compute hybrid ensemble achieved **Composite: 0.6117** (`Subtask 1: 0.7097 | Subtask 2: 0.3832`).
+Across a total of **55 submissions** on the official competition leaderboard, the **#1 top submission** achieved a **Composite Score of 0.7978** (`Subtask 1: 0.8254 | Subtask 2: 0.7333`).
+
+Team **Travelling Salesman** placed **Rank #40 out of 55** with a best evaluated **Composite Score of 0.6637** (`Subtask 1: 0.7275 | Subtask 2: 0.5149`), while our best fully automated local-compute hybrid ensemble achieved **Composite: 0.6117** (`Subtask 1: 0.7097 | Subtask 2: 0.3832`).
+
+For a detailed technical walkthrough of all experiments, architectural trade-offs, and key ML/NLP concepts prepared for review and technical interviews, see [`docs/self_documentation.md`](docs/self_documentation.md).
 
 ### Official Leaderboard Excerpt
 ![IEEE Big Data Cup 2026 Leaderboard](assets/leaderboard.png)
@@ -196,11 +200,12 @@ From these diagnostics:
 ├── analysis/                   # FAISS & TurboVec t-SNE + factor co-occurrence visualizations
 ├── artifacts/                  # Lightweight JSON prompt histories, keyword dicts, and multi-agent review profiles
 ├── assets/                     # Leaderboard image, certificate image/PDF, and embedding/co-occurrence figures
-├── docs/                       # Evaluation score log (score_list.txt), Claude annotation guide, improvement plan
+├── docs/                       # Evaluation score log (score_list.txt), Claude guide, improvement plan, self-documentation
 ├── submissions/                # Preserved prediction CSVs across all evaluated runs (including weighted/ and unweighted/)
 ├── data/                       # [gitignored] Raw/preprocessed CSVs, train.jsonl, FAISS/TurboVec indexes
 ├── checkpoints/                # [gitignored] Trained .pt checkpoints, .pkl label encoders, local HuggingFace weights
 ├── .gitignore                  # Tracks source, docs, images, metadata, and submission CSVs; blocks weights & raw datasets
+├── requirements.txt            # Python dependencies for local ML, QLoRA, RAG, vLLM, and visualization pipelines
 └── README.md
 ```
 

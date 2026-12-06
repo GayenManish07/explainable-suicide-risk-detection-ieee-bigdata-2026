@@ -1,0 +1,30 @@
+# Core Deep Learning & Transformers
+torch
+transformers
+datasets
+peft
+trl
+accelerate
+bitsandbytes
+huggingface_hub
+
+# Embeddings & Vector Search
+sentence-transformers
+faiss-cpu
+turbovec
+
+# High-Throughput Inference (Linux / WSL2 CUDA environments)
+vllm
+
+# Data Processing, Evaluation & Validation
+numpy
+pandas
+openpyxl
+scikit-learn
+pydantic
+tqdm
+
+# Visualization & Certificate Rendering
+matplotlib
+seaborn
+pymupdf
