@@ -205,6 +205,7 @@ From these diagnostics:
 ├── data/                       # [gitignored] Raw/preprocessed CSVs, train.jsonl, FAISS/TurboVec indexes
 ├── checkpoints/                # [gitignored] Trained .pt checkpoints, .pkl label encoders, local HuggingFace weights
 ├── .gitignore                  # Tracks source, docs, images, metadata, and submission CSVs; blocks weights & raw datasets
+├── LICENSE                     # MIT License (free to use with attribution)
 ├── requirements.txt            # Python dependencies for local ML, QLoRA, RAG, vLLM, and visualization pipelines
 └── README.md
 ```
@@ -246,3 +247,9 @@ We gratefully acknowledge the creators, researchers, and organizations behind th
   - Li et al. (2025), *Protective Factor-Aware Dynamic Influence Learning for Suicide Risk Prediction on Social Media*
 
 A special note of gratitude goes to the **open-weight AI ecosystem**. Being able to download, quantize, inspect logits, fine-tune with QLoRA, constrain JSON grammars via `vLLM`, and stress-test full multi-agent and RAG pipelines locally on a single 8 GB RTX 4070 made every architectural insight in this repository possible.
+
+---
+
+## License
+
+This repository is released under the [MIT License](LICENSE). You are free to use, modify, and distribute this code provided proper credit and the original copyright/license notice are preserved.
